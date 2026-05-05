@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>EchoWorks™</title>
+
+<style>
+
+/* ===== GLOBAL ===== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0d0d0d;
+    color:white;
+    font-family:Arial, sans-serif;
+}
+
+/* ===== NAVBAR ===== */
+
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    padding:20px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(0,0,0,0.75);
+    backdrop-filter:blur(10px);
+    z-index:1000;
+    border-bottom:1px solid #222;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:bold;
+}
+
+.nav-links a{
+    color:#ccc;
+    text-decoration:none;
+    margin-left:25px;
+    transition:0.3s;
+}
+
+.nav-links a:hover{
+    color:red;
+}
+
+/* ===== HERO ===== */
+
+.hero{
+    height:100vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.9)),
+    url("background.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero-content h1{
+    font-size:100px;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    font-size:25px;
+    color:#ccc;
+}
+
+.hero-buttons{
+    margin-top:40px;
+}
+
+.hero-buttons button{
+    margin:10px;
+}
+
+/* ===== BUTTONS ===== */
+
+button{
+    padding:15px 35px;
+    border:none;
+    border-radius:12px;
+    background:red;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#ff3333;
+    transform:scale(1.05);
+}
+
+/* ===== STATS ===== */
+
+.stats{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:30px;
+    margin:80px 20px;
+}
+
+.stat-box{
+    background:#171717;
+    width:260px;
+    padding:35px;
+    border-radius:20px;
+    text-align:center;
+    border:1px solid #333;
+    box-shadow:0 0 20px rgba(255,0,0,0.1);
+}
+
+.stat-box h2{
+    color:red;
+    font-size:45px;
+    margin-bottom:10px;
+}
+
+/* ===== PRODUCTS ===== */
+
+.section-title{
+    text-align:center;
+    font-size:45px;
+    margin-top:100px;
+    margin-bottom:40px;
+}
+
+.products{
+    width:90%;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:#181818;
+    padding:30px;
+    border-radius:20px;
+    border:1px solid #333;
+
+    transition:0.3s;
+
+    box-shadow:0 0 20px rgba(255,0,0,0.08);
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    border-color:red;
+    box-shadow:0 0 30px rgba(255,0,0,0.3);
+}
+
+.product-image{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:15px;
+    margin-bottom:20px;
+}
+
+.card h2{
+    margin-bottom:10px;
+}
+
+.price{
+    font-size:30px;
+    color:red;
+    margin-bottom:15px;
+    font-weight:bold;
+}
+
+.card p{
+    color:#ccc;
+    line-height:1.7;
+}
+
+.specs{
+    margin-top:20px;
+}
+
+.specs li{
+    margin-bottom:10px;
+    color:#ddd;
+}
+
+/* ===== ABOUT ===== */
+
+.about{
+    width:80%;
+    margin:120px auto;
+    text-align:center;
+    line-height:1.9;
+}
+
+.about h2{
+    font-size:45px;
+    margin-bottom:30px;
+}
+
+.quote{
+    margin-top:40px;
+    color:#bbb;
+    font-style:italic;
+    font-size:22px;
+}
+
+/* ===== FOOTER ===== */
+
+footer{
+    background:#050505;
+    padding:60px;
+    text-align:center;
+    border-top:1px solid #222;
+    box-shadow:0 -10px 30px rgba(255,0,0,0.08);
+}
+
+footer h3{
+    margin-bottom:20px;
+}
+
+footer p{
+    color:#999;
+    margin-bottom:10px;
+}
+
+/* ===== MOBILE ===== */
+
+@media(max-width:700px){
+
+    .hero-content h1{
+        font-size:60px;
+    }
+
+    .nav-links{
+        display:none;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- ===== NAVBAR ===== -->
+
+<nav>
+
+    <div class="logo">
+        EchoWorks™
+    </div>
+
+    <div class="nav-links">
+        <a href="#">Home</a>
+        <a href="#">Products</a>
+        <a href="#">Technology</a>
+        <a href="#">Contact</a>
+    </div>
+
+</nav>
+
+<!-- ===== HERO ===== -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <h1>EchoWorks™</h1>
+
+        <p>
+            Redefining Vertical Survival
+        </p>
+
+        <div class="hero-buttons">
+
+            <button onclick="alert('WELCOME TO ECHOWORKS')">
+                EXPLORE
+            </button>
+
+            <button onclick="alert('INVESTOR ACCESS DENIED')">
+                INVESTORS
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===== STATS ===== -->
+
+<div class="stats">
+
+    <div class="stat-box">
+        <h2>12,491</h2>
+        <p>Climbers Trust EchoWorks</p>
+    </div>
+
+    <div class="stat-box">
+        <h2>52kN</h2>
+        <p>Maximum Tested Load</p>
+    </div>
+
+    <div class="stat-box">
+        <h2>100%</h2>
+        <p>Survival Rate*</p>
+    </div>
+
+</div>
+
+<!-- ===== PRODUCTS ===== -->
+
+<h1 class="section-title">
+    Featured Products
+</h1>
+
+<div class="products">
+
+    <!-- EchoCore -->
+
+    <div class="card">
+
+        <img src="echocore.jpg" class="product-image">
+
+        <h2>EchoCore™ Harness</h2>
+
+        <div class="price">$65</div>
+
+        <p>
+            Tactical climbing harness engineered for advanced force distribution and comfort.
+        </p>
+
+        <ul class="specs">
+            <li>✔ Aerospace-inspired structure</li>
+            <li>✔ Dynamic load resistance</li>
+            <li>✔ Tactical lightweight padding</li>
+        </ul>
+
+        <button onclick="alert('PREORDER RECEIVED')">
+            PREORDER
+        </button>
+
+    </div>
+
+    <!-- PhantomLock -->
+
+    <div class="card">
+
+        <img src="phantomlock.jpg" class="product-image">
+
+        <h2>PhantomLock™ Carabiner</h2>
+
+        <div class="price">$15</div>
+
+        <p>
+            Ultra-strength locking carabiner for extreme vertical systems.
+        </p>
+
+        <ul class="specs">
+            <li>✔ Forged aluminum body</li>
+            <li>✔ Military-grade finish</li>
+            <li>✔ Tested beyond reason</li>
+        </ul>
+
+        <button onclick="alert('PREORDER RECEIVED')">
+            PREORDER
+        </button>
+
+    </div>
+
+    <!-- Rope -->
+
+    <div class="card">
+
+        <img src="voidrope.jpg" class="product-image">
+
+        <h2>VoidRope™ Dynamic 80m</h2>
+
+        <div class="price">$246</div>
+
+        <p>
+            Dynamic rope optimized for impact absorption and durability.
+        </p>
+
+        <ul class="specs">
+            <li>✔ Extreme abrasion resistance</li>
+            <li>✔ Dynamic impact absorption</li>
+            <li>✔ Outdoor optimized core</li>
+        </ul>
+
+        <button onclick="alert('PREORDER RECEIVED')">
+            PREORDER
+        </button>
+
+    </div>
+
+    <!-- Vauix -->
+
+    <div class="card">
+
+        <img src="vauix.jpg" class="product-image">
+
+        <h2>Vauix™ ATC Device</h2>
+
+        <div class="price">$55</div>
+
+        <p>
+            Precision belay and rappel device engineered for smooth rope control.
+        </p>
+
+        <ul class="specs">
+            <li>✔ Heat dissipation structure</li>
+            <li>✔ Controlled friction system</li>
+            <li>✔ Compact tactical design</li>
+        </ul>
+
+        <button onclick="alert('PREORDER RECEIVED')">
+            PREORDER
+        </button>
+
+    </div>
+
+    <!-- Sling -->
+
+    <div class="card">
+
+        <img src="sling.jpg" class="product-image">
+
+        <h2>Dyneema Sling™</h2>
+
+        <div class="price">$13</div>
+
+        <p>
+            Ultra-light high-strength sling system for alpine setups.
+        </p>
+
+        <ul class="specs">
+            <li>✔ Dyneema fiber construction</li>
+            <li>✔ High tensile strength</li>
+            <li>✔ Abrasion resistant weave</li>
+        </ul>
+
+        <button onclick="alert('PREORDER RECEIVED')">
+            PREORDER
+        </button>
+
+    </div>
+
+    <!-- Mable -->
+
+    <div class="card">
+
+        <img src="mable.jpg" class="product-image">
+
+        <h2>Mable™</h2>
+
+        <div class="price">$60</div>
+
+        <p>
+            Ultra-friction belay device engineered for maximum rope control.
+        </p>
+
+        <ul class="specs">
+            <li>✔ Ultra friction system</li>
+            <li>✔ Heat resistant structure</li>
+            <li>✔ Extreme control handling</li>
+        </ul>
+
+        <button onclick="alert('PREORDER RECEIVED')">
+            PREORDER
+        </button>
+
+    </div>
+
+    <!-- Mable Plus -->
+
+    <div class="card">
+
+        <img src="mableplus.jpg" class="product-image">
+
+        <h2>Mable Plus™</h2>
+
+        <div class="price">$67</div>
+
+        <p>
+            Enhanced Mable system with assisted locking technology.
+        </p>
+
+        <ul class="specs">
+            <li>✔ Assisted locking system</li>
+            <li>✔ Tactical grip geometry</li>
+            <li>✔ Advanced friction channels</li>
+        </ul>
+
+        <button onclick="alert('PREORDER RECEIVED')">
+            PREORDER
+        </button>
+
+    </div>
+
+    <!-- MableX -->
+
+    <div class="card">
+
+        <img src="mablex.jpg" class="product-image">
+
+        <h2>MableX™</h2>
+
+        <div class="price">$78</div>
+
+        <p>
+            Premium dual-mode belay and rappel system.
+        </p>
+
+        <ul class="specs">
+            <li>✔ Dedicated rappel lock</li>
+            <li>✔ Dedicated belay mode</li>
+            <li>✔ Extreme rope control</li>
+        </ul>
+
+        <button onclick="alert('PREORDER RECEIVED')">
+            PREORDER
+        </button>
+
+    </div>
+
+    <!-- Fish Sauce -->
+
+    <div class="card">
+
+        <img src="fishsauce.jpg" class="product-image">
+
+        <h2>EchoWorks™ Fish Sauce</h2>
+
+        <div class="price">$1</div>
+
+        <p>
+            “Rich flavor in every bite.”
+            Tactical fish sauce for elite climbers.
+        </p>
+
+        <ul class="specs">
+            <li>✔ Field-tested with noodles</li>
+            <li>✔ Emotional support included</li>
+            <li>✔ Tactical bottle design</li>
+        </ul>
+
+        <button onclick="alert('PREORDER RECEIVED')">
+            PREORDER
+        </button>
+
+    </div>
+
+</div>
+
+<!-- ===== ABOUT ===== -->
+
+<div class="about">
+
+    <h2>About EchoWorks™</h2>
+
+    <p>
+        EchoWorks is a fictional climbing equipment company focused on tactical engineering,
+        aerospace-inspired systems, and extreme-performance vertical gear.
+    </p>
+
+    <br>
+
+    <p>
+        Every product is “tested” under completely unreasonable conditions using simulated stress environments and advanced force analysis systems.
+    </p>
+
+    <div class="quote">
+        “Built for heights. Tested beyond reason.”
+    </div>
+
+</div>
+
+<!-- ===== FOOTER ===== -->
+
+<footer>
+
+    <h3>EchoWorks™ Global Equipment Division</h3>
+
+    <p>Phone: 333666LARP</p>
+
+    <p>Email: Gygenceworks@gmail.com</p>
+
+    <p>© EchoWorks Industries</p>
+
+</footer>
+
+</body>
+
+</html>
